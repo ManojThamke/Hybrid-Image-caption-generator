@@ -64,6 +64,8 @@ vision_key.json
 # -----------------------------
 .cache/
 huggingface/
-"\\wsl.localhost\Ubuntu\home\manoj\image-caption-generator\Miniconda3-latest-Linux-x86_64.sh"
-"\\wsl.localhost\Ubuntu\home\manoj\image-caption-generator\moaaz-baig-3DGDVScjBb4-unsplash.jpgZone.Identifier"
-"\\wsl.localhost\Ubuntu\home\manoj\image-caption-generator\3bf863cc.pub"
+# Conda installer
+Miniconda3-latest-Linux-x86_64.sh
+
+# Google Vision API key
+vision_key.json
