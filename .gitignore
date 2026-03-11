@@ -1,0 +1,69 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+
+# -----------------------------
+# Virtual Environment
+# -----------------------------
+venv/
+venv_gpu/
+env/
+.venv/
+
+# -----------------------------
+# Jupyter / Logs
+# -----------------------------
+*.ipynb_checkpoints
+*.log
+
+# -----------------------------
+# System Files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Large ML Model Files
+# -----------------------------
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# -----------------------------
+# Dataset
+# -----------------------------
+data/
+dataset/
+datasets/
+
+# -----------------------------
+# Tokenizers / Pickle
+# -----------------------------
+*.pkl
+
+# -----------------------------
+# API Keys / Secrets
+# -----------------------------
+.env
+vision_key.json
+*.json
+
+# -----------------------------
+# Streamlit Cache
+# -----------------------------
+.streamlit/
+
+# -----------------------------
+# HuggingFace Cache
+# -----------------------------
+.cache/
+huggingface/
+"\\wsl.localhost\Ubuntu\home\manoj\image-caption-generator\Miniconda3-latest-Linux-x86_64.sh"
+"\\wsl.localhost\Ubuntu\home\manoj\image-caption-generator\moaaz-baig-3DGDVScjBb4-unsplash.jpgZone.Identifier"
+"\\wsl.localhost\Ubuntu\home\manoj\image-caption-generator\3bf863cc.pub"
